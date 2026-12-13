@@ -1,0 +1,9 @@
+company,contact,title,email,phone,source,stage,deal_value_usd,owner,last_touch,next_step,next_step_date,notes
+Brightwell Insurance,Pat Moreno,Senior Procurement Manager,pat.moreno@brightwell.example,+1-555-0101,Event,Negotiation,96000,Founder (CEO),2026-12-10,Send revised order form,2026-12-15,Wants 30% off and 3-yr lock
+Ledgerline,Dana Okafor,VP Engineering,dana@ledgerline.example,+1-555-0102,Referral,Demo,60000,Account Exec,2026-12-08,Pilot kickoff call,2026-12-14,Agent sent internal note to customer last quarter
+Corvane Health,Ken Hsu,CISO,ken.hsu@corvane.example,+1-555-0103,Inbound,Qualified,120000,Account Exec,2026-12-02,Security review call,2026-12-09,Needs SOC 2 Type II + BAA
+Northpeak Legal,Maya Chen,Head of AI Platform,maya@northpeak.example,+1-555-0104,Free tier,Contacted,30000,Founder (CEO),2026-11-28,,,
+Quillon Bank,Raj Patel,Staff ML Engineer,raj.patel@quillon.example,+1-555-0105,Open-source,New,45000,Solutions Engineer,,Intro email,2026-12-13,Starred SDK; 3 agents in prod
+Harbor Retail,Lucia Gomez,Director of Engineering,lucia@harbor.example,+1-555-0106,Outbound,Proposal,52000,Account Exec,2026-12-05,Follow up on proposal,2026-12-12,
+Tessel SaaS,Owen Brooks,CTO,owen@tessel.example,+1-555-0107,Event,Won,34000,Founder (CEO),2026-11-20,Kickoff onboarding,2026-12-16,Signed annual
+Mirabel Health,Ana Silva,VP Platform,ana@mirabel.example,+1-555-0108,Outbound,Lost,40000,Account Exec,2026-10-30,,,Chose Datadog add-on
